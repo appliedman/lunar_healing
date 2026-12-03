@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>루나 코스모스 | 달빛 홀리스틱 힐링</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto+Sans+KR:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="nav-wrap">
+      <a href="#" class="brand">
+        <span class="moon-icon" aria-hidden="true"></span>
+        <span>
+          <span class="brand-title">LUNA COSMOS</span>
+          <span class="brand-sub">Holistic Healing Sanctuary</span>
+        </span>
+      </a>
+      <nav aria-label="주요 메뉴">
+        <a href="#healing">홀리스틱 치유</a>
+        <a href="lunar.html">달의 리듬</a>
+        <a href="solar3d.html">태양계 3D</a>
+        <a href="#problem-cards">문제 카드</a>
+        <div class="planet-nav" role="group" aria-label="행성 전환">
+          <button type="button" class="planet-btn active" data-planet="moon">🌙 달</button>
+          <button type="button" class="planet-btn" data-planet="saturn">🪐 토성</button>
+          <button type="button" class="planet-btn" data-planet="mars">🔴 화성</button>
+          <button type="button" class="planet-btn" data-planet="neptune">🔵 해왕성</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <div class="page-layout">
+    <!-- 좌측 메인 콘텐츠 -->
+    <main>
+      <section class="hero">
+        <div class="hero-moon" aria-hidden="true"></div>
+        <span class="hero-badge">✦ Moonlight &amp; Cosmic Holistic Healing</span>
+        <h1>달빛의 고요함 속에서<br>몸과 마음, 우주의 리듬을 잇다</h1>
+        <p>
+          인간은 우주와 분리된 존재가 아닙니다. 달의 차고 기욺처럼 우리의 신경계와 감정,
+          생체 에너지도 고유한 주기를 따릅니다. 고요한 달빛 아래에서 온전한 회복을 경험해 보세요.
+        </p>
+        <div class="hero-actions">
+          <a href="#healing" class="btn-primary">치유 여정 시작하기</a>
+          <a href="#problem-cards" class="btn-ghost">오늘의 문제 카드 풀기</a>
+        </div>
+      </section>
+
+      <section id="healing" class="section-card">
+        <div class="section-header">
+          <div class="section-kicker">Holistic Balance</div>
+          <h2>우주적 관점의 3대 홀리스틱 치유</h2>
+        </div>
+        <div class="pillar-grid">
+          <article class="pillar">
+            <span class="pillar-symbol">🌙</span>
+            <h3>마음의 정화 (Mind)</h3>
+            <p>달빛 호흡과 침묵 명상을 통해 과활성화된 교감신경을 이완하고 내면의 고요를 회복합니다.</p>
+          </article>
+          <article class="pillar">
+            <span class="pillar-symbol">✨</span>
+            <h3>신체의 조화 (Body)</h3>
+            <p>생체 시계(Circadian Rhythm)와 수면 주기를 조율하여 세포 수준의 자연 치유력을 높입니다.</p>
+          </article>
+          <article class="pillar">
+            <span class="pillar-symbol">🌌</span>
+            <h3>에너지 연결 (Cosmos)</h3>
+            <p>소리 진동(싱잉볼·주파수)과 자연의 주기에 공명하며 정서적 균형과 직관을 깨웁니다.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="lunar-cycle" class="section-card">
+        <div class="section-header">
+          <div class="section-kicker">Lunar Rhythm Guide</div>
+          <h2>달의 위상에 맞춘 힐링 루틴</h2>
+        </div>
+        <div class="phase-list">
+          <div class="phase-item">
+            <div class="phase-dot">🌑</div>
+            <div>
+              <h3>초승달 · 의도와 시작</h3>
+              <p>새로운 치유 목표를 적고 조용한 호흡으로 마음을 비우는 시기입니다.</p>
+            </div>
+          </div>
+          <div class="phase-item">
+            <div class="phase-dot">🌓</div>
+            <div>
+              <h3>상현달 · 에너지 확장</h3>
+              <p>가벼운 요가와 걷기 명상으로 몸의 순환과 활력을 끌어올립니다.</p>
+            </div>
+          </div>
+          <div class="phase-item">
+            <div class="phase-dot">🌕</div>
+            <div>
+              <h3>보름달 · 충만과 감사</h3>
+              <p>감정이 증폭되는 시기이므로 깊은 이완과 사운드 힐링으로 균형을 잡습니다.</p>
+            </div>
+          </div>
+          <div class="phase-item">
+            <div class="phase-dot">🌗</div>
+            <div>
+              <h3>하현달 · 비움과 회복</h3>
+              <p>불필요한 긴장과 피로를 내려놓고 숙면과 휴식에 집중합니다.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- 우측 사이드바: 문제 카드블록 (problems.csv 연동) -->
+    <aside id="problem-cards" class="sidebar" data-page="index" aria-label="홀리스틱 문제 카드블록">
+      <div class="sidebar-header">
+        <div class="kicker">Cosmic Quiz Cards</div>
+        <h2>오늘의 문제 카드블록</h2>
+        <p>카드를 눌러 달과 우주, 홀리스틱 힐링의 원리를 확인해 보세요.</p>
+      </div>
+      <div id="problem-card-list" style="display: flex; flex-direction: column; gap: 18px;"></div>
+    </aside>
+  </div>
+
+  <footer>
+    <p>&copy; 2026 LUNA COSMOS · 달빛과 우주의 리듬을 담은 홀리스틱 힐링</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

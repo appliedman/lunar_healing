@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>태양계 3D | 루나 코스모스</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Gowun+Batang:wght@400;700&family=Noto+Sans+KR:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="nav-wrap">
+      <a href="index.html" class="brand">
+        <span class="moon-icon" aria-hidden="true"></span>
+        <span>
+          <span class="brand-title">LUNA COSMOS</span>
+          <span class="brand-sub">Holistic Healing Sanctuary</span>
+        </span>
+      </a>
+      <nav aria-label="주요 메뉴">
+        <a href="index.html#healing">홀리스틱 치유</a>
+        <a href="lunar.html">달의 리듬</a>
+        <a href="solar3d.html" style="color: var(--moon-silver); font-weight: 600;">태양계 3D</a>
+        <a href="index.html#problem-cards">문제 카드</a>
+        <div class="planet-nav" role="group" aria-label="행성 전환">
+          <button type="button" class="planet-btn active" data-planet="moon">🌙 달</button>
+          <button type="button" class="planet-btn" data-planet="saturn">🪐 토성</button>
+          <button type="button" class="planet-btn" data-planet="mars">🔴 화성</button>
+          <button type="button" class="planet-btn" data-planet="neptune">🔵 해왕성</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main class="solar-stage">
+    <div id="solar-canvas-wrap" class="solar-canvas-wrap"></div>
+
+    <!-- 좌상단 안내 타이틀 -->
+    <div class="solar-title-overlay">
+      <span class="hero-badge" style="margin-bottom: 10px;">✦ Interactive 3D Solar System</span>
+      <h1>태양계 3D 우주 명상 공간</h1>
+      <p>드래그로 시점을 회전하고, 행성을 클릭해 홀리스틱 치유 메시지를 확인해 보세요.</p>
+    </div>
+
+    <!-- 우측 행성 정보 패널 (행성 클릭 시 표시) -->
+    <aside id="planet-info-panel" class="planet-info-panel" aria-live="polite">
+      <div id="info-planet-sub" class="kicker"></div>
+      <h2 id="info-planet-name"></h2>
+      <div id="info-planet-energy" class="info-energy"></div>
+      <p id="info-planet-desc"></p>
+    </aside>
+
+    <!-- 하단 컨트롤 HUD -->
+    <div class="solar-hud">
+      <button type="button" id="btn-pause" class="hud-btn">⏸ 공전 일시정지</button>
+      <button type="button" id="btn-orbits" class="hud-btn">◯ 궤도선 숨기기</button>
+      <label class="hud-speed">
+        <span>공전 속도</span>
+        <input type="range" id="speed-slider" min="0.2" max="3" step="0.1" value="1">
+      </label>
+      <button type="button" id="btn-reset" class="hud-btn">↺ 시점 초기화</button>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.146.0/build/three.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/three@0.146.0/examples/js/controls/OrbitControls.js"></script>
+  <script src="solar3d.js"></script>
+</body>
+</html>
